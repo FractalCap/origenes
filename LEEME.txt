@@ -1,0 +1,24 @@
+HOTEL ORÍGENES GUATAPÉ - propuesta web
+
+Archivos
+  index.html   la página           app.js / iconos.js   lo que la hace funcionar
+  admin.html   el panel            panel.css            estilos del panel
+  blog.html    seis artículos      *.woff2, *.jpg, *.webp, franja.svg   marca y fotos
+
+Cómo subirla: arrastra la carpeta completa a Vercel, Netlify o cualquier hosting. No necesita base de datos.
+Panel: abre admin.html y toca "Entrar al panel" (sin correo ni contraseña).
+
+Cómo se conectan la página y el panel
+  Comparten el almacenamiento del navegador. Una reserva hecha en index.html aparece en el panel, y los
+  precios, bloqueos y reservas confirmadas del panel se ven en la página. Solo en ese mismo navegador.
+  "Restablecer", arriba en el panel, vuelve a los datos de ejemplo.
+
+Dónde cambiar las cosas
+  Tarifas, cantidades y carta: al final de index.html (TARIFAS, UNIDADES, CARTA_FAVORITOS, CARTA_BEBIDAS)
+  Habitaciones, planes, galería, reels y asistente: app.js
+  Colores: variables --ink, --brass y --bone al inicio de index.html
+
+Por confirmar con el hotel
+  RNT, correo, tarifas (salvo la promoción desde $86.000), número de habitaciones, desayuno, parqueadero,
+  mascotas, recepción 24 horas, restaurante, terraza y sus cartas, fotos de la habitación interna,
+  documentos legales y permiso para usar las fotos en alta resolución.
